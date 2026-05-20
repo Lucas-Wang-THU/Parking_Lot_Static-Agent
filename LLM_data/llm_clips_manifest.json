@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "kind": "llm_data_clip_index",
+  "out_dir": "D:\\Parking_lot_static\\LLM_data",
+  "sampling_interval_s": 5.0,
+  "total_slots": null,
+  "clips": [
+    {
+      "clip": "DJI_0001",
+      "file": "DJI_0001_parking_lot_llm_5s.json",
+      "n_raw_frames": 10541,
+      "n_samples": 85
+    },
+    {
+      "clip": "DJI_0002",
+      "file": "DJI_0002_parking_lot_llm_5s.json",
+      "n_raw_frames": 11726,
+      "n_samples": 94
+    },
+    {
+      "clip": "DJI_0003",
+      "file": "DJI_0003_parking_lot_llm_5s.json",
+      "n_raw_frames": 9276,
+      "n_samples": 75
+    },
+    {
+      "clip": "DJI_0004",
+      "file": "DJI_0004_parking_lot_llm_5s.json",
+      "n_raw_frames": 12221,
+      "n_samples": 98
+    },
+    {
+      "clip": "DJI_0005",
+      "file": "DJI_0005_parking_lot_llm_5s.json",
+      "n_raw_frames": 11311,
+      "n_samples": 91
+    },
+    {
+      "clip": "DJI_0006",
+      "file": "DJI_0006_parking_lot_llm_5s.json",
+      "n_raw_frames": 11511,
+      "n_samples": 93
+    },
+    {
+      "clip": "DJI_0007",
+      "file": "DJI_0007_parking_lot_llm_5s.json",
+      "n_raw_frames": 11281,
+      "n_samples": 91
+    },
+    {
+      "clip": "DJI_0008",
+      "file": "DJI_0008_parking_lot_llm_5s.json",
+      "n_raw_frames": 11311,
+      "n_samples": 91
+    },
+    {
+      "clip": "DJI_0009",
+      "file": "DJI_0009_parking_lot_llm_5s.json",
+      "n_raw_frames": 9641,
+      "n_samples": 78
+    },
+    {
+      "clip": "DJI_0010",
+      "file": "DJI_0010_parking_lot_llm_5s.json",
+      "n_raw_frames": 6441,
+      "n_samples": 52
+    },
+    {
+      "clip": "DJI_0011",
+      "file": "DJI_0011_parking_lot_llm_5s.json",
+      "n_raw_frames": 6651,
+      "n_samples": 54
+    },
+    {
+      "clip": "DJI_0012",
+      "file": "DJI_0012_parking_lot_llm_5s.json",
+      "n_raw_frames": 11301,
+      "n_samples": 91
+    },
+    {
+      "clip": "DJI_0013",
+      "file": "DJI_0013_parking_lot_llm_5s.json",
+      "n_raw_frames": 9286,
+      "n_samples": 75
+    },
+    {
+      "clip": "DJI_0014",
+      "file": "DJI_0014_parking_lot_llm_5s.json",
+      "n_raw_frames": 10621,
+      "n_samples": 85
+    },
+    {
+      "clip": "DJI_0015",
+      "file": "DJI_0015_parking_lot_llm_5s.json",
+      "n_raw_frames": 12581,
+      "n_samples": 101
+    },
+    {
+      "clip": "DJI_0016",
+      "file": "DJI_0016_parking_lot_llm_5s.json",
+      "n_raw_frames": 10581,
+      "n_samples": 85
+    },
+    {
+      "clip": "DJI_0017",
+      "file": "DJI_0017_parking_lot_llm_5s.json",
+      "n_raw_frames": 11351,
+      "n_samples": 91
+    },
+    {
+      "clip": "DJI_0018",
+      "file": "DJI_0018_parking_lot_llm_5s.json",
+      "n_raw_frames": 10860,
+      "n_samples": 87
+    },
+    {
+      "clip": "DJI_0019",
+      "file": "DJI_0019_parking_lot_llm_5s.json",
+      "n_raw_frames": 10106,
+      "n_samples": 81
+    },
+    {
+      "clip": "DJI_0020",
+      "file": "DJI_0020_parking_lot_llm_5s.json",
+      "n_raw_frames": 10646,
+      "n_samples": 86
+    },
+    {
+      "clip": "DJI_0021",
+      "file": "DJI_0021_parking_lot_llm_5s.json",
+      "n_raw_frames": 7871,
+      "n_samples": 63
+    },
+    {
+      "clip": "DJI_0022",
+      "file": "DJI_0022_parking_lot_llm_5s.json",
+      "n_raw_frames": 10981,
+      "n_samples": 88
+    },
+    {
+      "clip": "DJI_0023",
+      "file": "DJI_0023_parking_lot_llm_5s.json",
+      "n_raw_frames": 9111,
+      "n_samples": 73
+    },
+    {
+      "clip": "DJI_0024",
+      "file": "DJI_0024_parking_lot_llm_5s.json",
+      "n_raw_frames": 11901,
+      "n_samples": 96
+    },
+    {
+      "clip": "DJI_0025",
+      "file": "DJI_0025_parking_lot_llm_5s.json",
+      "n_raw_frames": 12741,
+      "n_samples": 102
+    },
+    {
+      "clip": "DJI_0026",
+      "file": "DJI_0026_parking_lot_llm_5s.json",
+      "n_raw_frames": 10450,
+      "n_samples": 84
+    },
+    {
+      "clip": "DJI_0027",
+      "file": "DJI_0027_parking_lot_llm_5s.json",
+      "n_raw_frames": 11876,
+      "n_samples": 96
+    },
+    {
+      "clip": "DJI_0028",
+      "file": "DJI_0028_parking_lot_llm_5s.json",
+      "n_raw_frames": 10586,
+      "n_samples": 85
+    },
+    {
+      "clip": "DJI_0029",
+      "file": "DJI_0029_parking_lot_llm_5s.json",
+      "n_raw_frames": 12126,
+      "n_samples": 98
+    },
+    {
+      "clip": "DJI_0030",
+      "file": "DJI_0030_parking_lot_llm_5s.json",
+      "n_raw_frames": 10986,
+      "n_samples": 88
+    }
+  ]
+}

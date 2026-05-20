@@ -1,0 +1,54 @@
+# Vehicle count forecasting from time series (5 s CSVs under dataset/)
+
+data:
+  dataset_root: dataset
+  target_column: vehicle_count
+  time_column: relative_time_s
+  # Sliding windows are built **inside each DJI clip only** (never cross clips).
+  gap_between_clips_minutes: 10
+
+features:
+  # Per timestep: normalized relative_time + optional past vehicle_count in window
+  use_time: true
+  use_count_in_window: true
+
+window:
+  size: 10
+  horizon: 1
+  # Predict vehicle_count at t+horizon given window ending at t
+
+model:
+  name: transformer
+  # --- LSTM ---
+  lstm:
+    hidden_size: 128
+    num_layers: 2
+    dropout: 0.2
+    bidirectional: false
+  # --- Transformer ---
+  transformer:
+    d_model: 256
+    nhead: 8
+    num_layers: 3
+    dim_feedforward: 256
+    dropout: 0.1
+    pool: mean
+
+train:
+  batch_size: 64
+  epochs: 50
+  lr: 0.001
+  weight_decay: 0.0001
+  grad_clip_norm: 1.0
+  early_stopping_patience: 15
+  lr_scheduler: plateau
+  # plateau | cosine | none
+  plateau_factor: 0.5
+  plateau_patience: 5
+  cosine_t_max: null
+  seed: 3407
+  num_workers: 0
+  use_amp: true
+
+result:
+  root: result

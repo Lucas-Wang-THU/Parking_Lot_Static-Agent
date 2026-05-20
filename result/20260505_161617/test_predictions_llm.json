@@ -1,0 +1,3666 @@
+{
+  "schema_version": "1.0",
+  "kind": "forecast_test_windows",
+  "meta": {
+    "run_dir": "D:\\Parking_lot_static\\result\\20260505_161617",
+    "dataset_root": "D:\\Parking_lot_static\\dataset",
+    "model_name": "lstm",
+    "window": 8,
+    "horizon": 1,
+    "time_column": "relative_time_s",
+    "target_column": "vehicle_count",
+    "features": {
+      "use_time": true,
+      "use_count_in_window": true
+    },
+    "postprocess": {
+      "round_predictions": true,
+      "round_mode": "round",
+      "clip_min": 0.0
+    },
+    "metrics": {
+      "test_smooth_l1": 1.0362478630452217,
+      "test_mae": 1.4367088607594938,
+      "test_rmse": 1.8910180768804425,
+      "n_test": 158
+    },
+    "llm_total_slots": null,
+    "note": "Each sample is one sliding window on test.csv; forecast_horizon steps align with y at indices i+window .. i+window+horizon-1."
+  },
+  "samples": [
+    {
+      "sample_index": 0,
+      "clip": "DJI_0001",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 395.0,
+        "wall_datetime": "2020-06-20 15:09:59",
+        "sample_grid_s": 395.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 400.0,
+          "wall_datetime": "2020-06-20 15:10:04",
+          "sample_grid_s": 400.0,
+          "vehicle_count_actual": 170.0,
+          "vehicle_count_pred_raw": 170.2491455078125,
+          "vehicle_count_pred": 170.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 1,
+      "clip": "DJI_0001",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 400.0,
+        "wall_datetime": "2020-06-20 15:10:04",
+        "sample_grid_s": 400.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 405.0,
+          "wall_datetime": "2020-06-20 15:10:09",
+          "sample_grid_s": 405.0,
+          "vehicle_count_actual": 170.0,
+          "vehicle_count_pred_raw": 170.4886932373047,
+          "vehicle_count_pred": 170.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 2,
+      "clip": "DJI_0001",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 405.0,
+        "wall_datetime": "2020-06-20 15:10:09",
+        "sample_grid_s": 405.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 410.0,
+          "wall_datetime": "2020-06-20 15:10:14",
+          "sample_grid_s": 410.0,
+          "vehicle_count_actual": 170.0,
+          "vehicle_count_pred_raw": 170.585693359375,
+          "vehicle_count_pred": 171.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 3,
+      "clip": "DJI_0001",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 410.0,
+        "wall_datetime": "2020-06-20 15:10:14",
+        "sample_grid_s": 410.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 415.0,
+          "wall_datetime": "2020-06-20 15:10:19",
+          "sample_grid_s": 415.0,
+          "vehicle_count_actual": 170.0,
+          "vehicle_count_pred_raw": 170.7049102783203,
+          "vehicle_count_pred": 171.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 4,
+      "clip": "DJI_0001",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 415.0,
+        "wall_datetime": "2020-06-20 15:10:19",
+        "sample_grid_s": 415.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 420.0,
+          "wall_datetime": "2020-06-20 15:10:24",
+          "sample_grid_s": 420.0,
+          "vehicle_count_actual": 170.0,
+          "vehicle_count_pred_raw": 170.8504638671875,
+          "vehicle_count_pred": 171.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 5,
+      "clip": "DJI_0002",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 430.0,
+        "wall_datetime": "2020-06-20 15:17:38",
+        "sample_grid_s": 430.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 435.0,
+          "wall_datetime": "2020-06-20 15:17:43",
+          "sample_grid_s": 435.0,
+          "vehicle_count_actual": 172.0,
+          "vehicle_count_pred_raw": 171.9957733154297,
+          "vehicle_count_pred": 172.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 6,
+      "clip": "DJI_0002",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 435.0,
+        "wall_datetime": "2020-06-20 15:17:43",
+        "sample_grid_s": 435.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 440.0,
+          "wall_datetime": "2020-06-20 15:17:48",
+          "sample_grid_s": 440.0,
+          "vehicle_count_actual": 172.0,
+          "vehicle_count_pred_raw": 172.20321655273438,
+          "vehicle_count_pred": 172.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 7,
+      "clip": "DJI_0002",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 440.0,
+        "wall_datetime": "2020-06-20 15:17:48",
+        "sample_grid_s": 440.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 445.0,
+          "wall_datetime": "2020-06-20 15:17:53",
+          "sample_grid_s": 445.0,
+          "vehicle_count_actual": 172.0,
+          "vehicle_count_pred_raw": 172.41461181640625,
+          "vehicle_count_pred": 172.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 8,
+      "clip": "DJI_0002",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 445.0,
+        "wall_datetime": "2020-06-20 15:17:53",
+        "sample_grid_s": 445.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 450.0,
+          "wall_datetime": "2020-06-20 15:17:58",
+          "sample_grid_s": 450.0,
+          "vehicle_count_actual": 172.0,
+          "vehicle_count_pred_raw": 172.6243438720703,
+          "vehicle_count_pred": 173.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 9,
+      "clip": "DJI_0002",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 450.0,
+        "wall_datetime": "2020-06-20 15:17:58",
+        "sample_grid_s": 450.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 455.0,
+          "wall_datetime": "2020-06-20 15:18:03",
+          "sample_grid_s": 455.0,
+          "vehicle_count_actual": 172.0,
+          "vehicle_count_pred_raw": 172.84710693359375,
+          "vehicle_count_pred": 173.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 10,
+      "clip": "DJI_0002",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 455.0,
+        "wall_datetime": "2020-06-20 15:18:03",
+        "sample_grid_s": 455.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 460.0,
+          "wall_datetime": "2020-06-20 15:18:08",
+          "sample_grid_s": 460.0,
+          "vehicle_count_actual": 172.0,
+          "vehicle_count_pred_raw": 173.0985107421875,
+          "vehicle_count_pred": 173.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 11,
+      "clip": "DJI_0002",
+      "window_index_in_clip": 6,
+      "context_end": {
+        "relative_time_s": 460.0,
+        "wall_datetime": "2020-06-20 15:18:08",
+        "sample_grid_s": 460.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 465.0,
+          "wall_datetime": "2020-06-20 15:18:13",
+          "sample_grid_s": 465.0,
+          "vehicle_count_actual": 173.0,
+          "vehicle_count_pred_raw": 173.20359802246094,
+          "vehicle_count_pred": 173.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 12,
+      "clip": "DJI_0003",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 350.0,
+        "wall_datetime": "2020-06-20 15:36:58",
+        "sample_grid_s": 350.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 355.0,
+          "wall_datetime": "2020-06-20 15:37:03",
+          "sample_grid_s": 355.0,
+          "vehicle_count_actual": 244.0,
+          "vehicle_count_pred_raw": 241.12693786621094,
+          "vehicle_count_pred": 241.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 13,
+      "clip": "DJI_0003",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 355.0,
+        "wall_datetime": "2020-06-20 15:37:03",
+        "sample_grid_s": 355.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 360.0,
+          "wall_datetime": "2020-06-20 15:37:08",
+          "sample_grid_s": 360.0,
+          "vehicle_count_actual": 243.0,
+          "vehicle_count_pred_raw": 241.68621826171875,
+          "vehicle_count_pred": 242.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 14,
+      "clip": "DJI_0003",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 360.0,
+        "wall_datetime": "2020-06-20 15:37:08",
+        "sample_grid_s": 360.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 365.0,
+          "wall_datetime": "2020-06-20 15:37:13",
+          "sample_grid_s": 365.0,
+          "vehicle_count_actual": 241.0,
+          "vehicle_count_pred_raw": 242.0650634765625,
+          "vehicle_count_pred": 242.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 15,
+      "clip": "DJI_0003",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 365.0,
+        "wall_datetime": "2020-06-20 15:37:13",
+        "sample_grid_s": 365.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 370.0,
+          "wall_datetime": "2020-06-20 15:37:18",
+          "sample_grid_s": 370.0,
+          "vehicle_count_actual": 239.0,
+          "vehicle_count_pred_raw": 242.20619201660156,
+          "vehicle_count_pred": 242.0,
+          "error": 3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 16,
+      "clip": "DJI_0004",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 450.0,
+        "wall_datetime": "2020-06-20 15:45:17",
+        "sample_grid_s": 450.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 455.0,
+          "wall_datetime": "2020-06-20 15:45:22",
+          "sample_grid_s": 455.0,
+          "vehicle_count_actual": 240.0,
+          "vehicle_count_pred_raw": 240.25308227539062,
+          "vehicle_count_pred": 240.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 17,
+      "clip": "DJI_0004",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 455.0,
+        "wall_datetime": "2020-06-20 15:45:22",
+        "sample_grid_s": 455.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 460.0,
+          "wall_datetime": "2020-06-20 15:45:27",
+          "sample_grid_s": 460.0,
+          "vehicle_count_actual": 240.0,
+          "vehicle_count_pred_raw": 240.30841064453125,
+          "vehicle_count_pred": 240.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 18,
+      "clip": "DJI_0004",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 460.0,
+        "wall_datetime": "2020-06-20 15:45:27",
+        "sample_grid_s": 460.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 465.0,
+          "wall_datetime": "2020-06-20 15:45:32",
+          "sample_grid_s": 465.0,
+          "vehicle_count_actual": 240.0,
+          "vehicle_count_pred_raw": 240.30010986328125,
+          "vehicle_count_pred": 240.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 19,
+      "clip": "DJI_0004",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 465.0,
+        "wall_datetime": "2020-06-20 15:45:32",
+        "sample_grid_s": 465.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 470.0,
+          "wall_datetime": "2020-06-20 15:45:37",
+          "sample_grid_s": 470.0,
+          "vehicle_count_actual": 241.0,
+          "vehicle_count_pred_raw": 240.19529724121094,
+          "vehicle_count_pred": 240.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 20,
+      "clip": "DJI_0004",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 470.0,
+        "wall_datetime": "2020-06-20 15:45:37",
+        "sample_grid_s": 470.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 475.0,
+          "wall_datetime": "2020-06-20 15:45:42",
+          "sample_grid_s": 475.0,
+          "vehicle_count_actual": 243.0,
+          "vehicle_count_pred_raw": 240.13404846191406,
+          "vehicle_count_pred": 240.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 21,
+      "clip": "DJI_0004",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 475.0,
+        "wall_datetime": "2020-06-20 15:45:42",
+        "sample_grid_s": 475.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 480.0,
+          "wall_datetime": "2020-06-20 15:45:47",
+          "sample_grid_s": 480.0,
+          "vehicle_count_actual": 242.0,
+          "vehicle_count_pred_raw": 240.2635498046875,
+          "vehicle_count_pred": 240.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 22,
+      "clip": "DJI_0004",
+      "window_index_in_clip": 6,
+      "context_end": {
+        "relative_time_s": 480.0,
+        "wall_datetime": "2020-06-20 15:45:47",
+        "sample_grid_s": 480.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 485.0,
+          "wall_datetime": "2020-06-20 15:45:52",
+          "sample_grid_s": 485.0,
+          "vehicle_count_actual": 242.0,
+          "vehicle_count_pred_raw": 240.3754119873047,
+          "vehicle_count_pred": 240.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 23,
+      "clip": "DJI_0005",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 420.0,
+        "wall_datetime": "2020-06-20 16:04:04",
+        "sample_grid_s": 420.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 425.0,
+          "wall_datetime": "2020-06-20 16:04:09",
+          "sample_grid_s": 425.0,
+          "vehicle_count_actual": 229.0,
+          "vehicle_count_pred_raw": 226.73403930664062,
+          "vehicle_count_pred": 227.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 24,
+      "clip": "DJI_0005",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 425.0,
+        "wall_datetime": "2020-06-20 16:04:09",
+        "sample_grid_s": 425.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 430.0,
+          "wall_datetime": "2020-06-20 16:04:14",
+          "sample_grid_s": 430.0,
+          "vehicle_count_actual": 229.0,
+          "vehicle_count_pred_raw": 227.028564453125,
+          "vehicle_count_pred": 227.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 25,
+      "clip": "DJI_0005",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 430.0,
+        "wall_datetime": "2020-06-20 16:04:14",
+        "sample_grid_s": 430.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 435.0,
+          "wall_datetime": "2020-06-20 16:04:19",
+          "sample_grid_s": 435.0,
+          "vehicle_count_actual": 228.0,
+          "vehicle_count_pred_raw": 227.22467041015625,
+          "vehicle_count_pred": 227.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 26,
+      "clip": "DJI_0005",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 435.0,
+        "wall_datetime": "2020-06-20 16:04:19",
+        "sample_grid_s": 435.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 440.0,
+          "wall_datetime": "2020-06-20 16:04:24",
+          "sample_grid_s": 440.0,
+          "vehicle_count_actual": 228.0,
+          "vehicle_count_pred_raw": 227.28526306152344,
+          "vehicle_count_pred": 227.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 27,
+      "clip": "DJI_0005",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 440.0,
+        "wall_datetime": "2020-06-20 16:04:24",
+        "sample_grid_s": 440.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 445.0,
+          "wall_datetime": "2020-06-20 16:04:29",
+          "sample_grid_s": 445.0,
+          "vehicle_count_actual": 228.0,
+          "vehicle_count_pred_raw": 227.51019287109375,
+          "vehicle_count_pred": 228.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 28,
+      "clip": "DJI_0005",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 445.0,
+        "wall_datetime": "2020-06-20 16:04:29",
+        "sample_grid_s": 445.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 450.0,
+          "wall_datetime": "2020-06-20 16:04:34",
+          "sample_grid_s": 450.0,
+          "vehicle_count_actual": 227.0,
+          "vehicle_count_pred_raw": 227.71603393554688,
+          "vehicle_count_pred": 228.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 29,
+      "clip": "DJI_0006",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 430.0,
+        "wall_datetime": "2020-06-20 16:12:32",
+        "sample_grid_s": 430.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 435.0,
+          "wall_datetime": "2020-06-20 16:12:37",
+          "sample_grid_s": 435.0,
+          "vehicle_count_actual": 258.0,
+          "vehicle_count_pred_raw": 257.0192565917969,
+          "vehicle_count_pred": 257.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 30,
+      "clip": "DJI_0006",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 435.0,
+        "wall_datetime": "2020-06-20 16:12:37",
+        "sample_grid_s": 435.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 440.0,
+          "wall_datetime": "2020-06-20 16:12:42",
+          "sample_grid_s": 440.0,
+          "vehicle_count_actual": 258.0,
+          "vehicle_count_pred_raw": 256.8921203613281,
+          "vehicle_count_pred": 257.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 31,
+      "clip": "DJI_0006",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 440.0,
+        "wall_datetime": "2020-06-20 16:12:42",
+        "sample_grid_s": 440.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 445.0,
+          "wall_datetime": "2020-06-20 16:12:47",
+          "sample_grid_s": 445.0,
+          "vehicle_count_actual": 259.0,
+          "vehicle_count_pred_raw": 256.7780456542969,
+          "vehicle_count_pred": 257.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 32,
+      "clip": "DJI_0006",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 445.0,
+        "wall_datetime": "2020-06-20 16:12:47",
+        "sample_grid_s": 445.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 450.0,
+          "wall_datetime": "2020-06-20 16:12:52",
+          "sample_grid_s": 450.0,
+          "vehicle_count_actual": 259.0,
+          "vehicle_count_pred_raw": 256.85260009765625,
+          "vehicle_count_pred": 257.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 33,
+      "clip": "DJI_0006",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 450.0,
+        "wall_datetime": "2020-06-20 16:12:52",
+        "sample_grid_s": 450.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 455.0,
+          "wall_datetime": "2020-06-20 16:12:57",
+          "sample_grid_s": 455.0,
+          "vehicle_count_actual": 259.0,
+          "vehicle_count_pred_raw": 256.9668884277344,
+          "vehicle_count_pred": 257.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 34,
+      "clip": "DJI_0006",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 455.0,
+        "wall_datetime": "2020-06-20 16:12:57",
+        "sample_grid_s": 455.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 460.0,
+          "wall_datetime": "2020-06-20 16:13:02",
+          "sample_grid_s": 460.0,
+          "vehicle_count_actual": 260.0,
+          "vehicle_count_pred_raw": 257.0820617675781,
+          "vehicle_count_pred": 257.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 35,
+      "clip": "DJI_0007",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 420.0,
+        "wall_datetime": "2020-06-20 16:31:36",
+        "sample_grid_s": 420.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 425.0,
+          "wall_datetime": "2020-06-20 16:31:41",
+          "sample_grid_s": 425.0,
+          "vehicle_count_actual": 305.0,
+          "vehicle_count_pred_raw": 304.9305725097656,
+          "vehicle_count_pred": 305.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 36,
+      "clip": "DJI_0007",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 425.0,
+        "wall_datetime": "2020-06-20 16:31:41",
+        "sample_grid_s": 425.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 430.0,
+          "wall_datetime": "2020-06-20 16:31:46",
+          "sample_grid_s": 430.0,
+          "vehicle_count_actual": 304.0,
+          "vehicle_count_pred_raw": 305.1639099121094,
+          "vehicle_count_pred": 305.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 37,
+      "clip": "DJI_0007",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 430.0,
+        "wall_datetime": "2020-06-20 16:31:46",
+        "sample_grid_s": 430.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 435.0,
+          "wall_datetime": "2020-06-20 16:31:51",
+          "sample_grid_s": 435.0,
+          "vehicle_count_actual": 305.0,
+          "vehicle_count_pred_raw": 305.1980895996094,
+          "vehicle_count_pred": 305.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 38,
+      "clip": "DJI_0007",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 435.0,
+        "wall_datetime": "2020-06-20 16:31:51",
+        "sample_grid_s": 435.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 440.0,
+          "wall_datetime": "2020-06-20 16:31:56",
+          "sample_grid_s": 440.0,
+          "vehicle_count_actual": 305.0,
+          "vehicle_count_pred_raw": 305.0902099609375,
+          "vehicle_count_pred": 305.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 39,
+      "clip": "DJI_0007",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 440.0,
+        "wall_datetime": "2020-06-20 16:31:56",
+        "sample_grid_s": 440.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 445.0,
+          "wall_datetime": "2020-06-20 16:32:01",
+          "sample_grid_s": 445.0,
+          "vehicle_count_actual": 306.0,
+          "vehicle_count_pred_raw": 304.9203186035156,
+          "vehicle_count_pred": 305.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 40,
+      "clip": "DJI_0007",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 445.0,
+        "wall_datetime": "2020-06-20 16:32:01",
+        "sample_grid_s": 445.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 450.0,
+          "wall_datetime": "2020-06-20 16:32:06",
+          "sample_grid_s": 450.0,
+          "vehicle_count_actual": 307.0,
+          "vehicle_count_pred_raw": 304.6788024902344,
+          "vehicle_count_pred": 305.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 41,
+      "clip": "DJI_0008",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 420.0,
+        "wall_datetime": "2020-06-20 16:39:12",
+        "sample_grid_s": 420.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 425.0,
+          "wall_datetime": "2020-06-20 16:39:17",
+          "sample_grid_s": 425.0,
+          "vehicle_count_actual": 285.0,
+          "vehicle_count_pred_raw": 282.3499450683594,
+          "vehicle_count_pred": 282.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 42,
+      "clip": "DJI_0008",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 425.0,
+        "wall_datetime": "2020-06-20 16:39:17",
+        "sample_grid_s": 425.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 430.0,
+          "wall_datetime": "2020-06-20 16:39:22",
+          "sample_grid_s": 430.0,
+          "vehicle_count_actual": 284.0,
+          "vehicle_count_pred_raw": 282.8933410644531,
+          "vehicle_count_pred": 283.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 43,
+      "clip": "DJI_0008",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 430.0,
+        "wall_datetime": "2020-06-20 16:39:22",
+        "sample_grid_s": 430.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 435.0,
+          "wall_datetime": "2020-06-20 16:39:27",
+          "sample_grid_s": 435.0,
+          "vehicle_count_actual": 284.0,
+          "vehicle_count_pred_raw": 283.1993713378906,
+          "vehicle_count_pred": 283.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 44,
+      "clip": "DJI_0008",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 435.0,
+        "wall_datetime": "2020-06-20 16:39:27",
+        "sample_grid_s": 435.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 440.0,
+          "wall_datetime": "2020-06-20 16:39:32",
+          "sample_grid_s": 440.0,
+          "vehicle_count_actual": 284.0,
+          "vehicle_count_pred_raw": 283.2792053222656,
+          "vehicle_count_pred": 283.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 45,
+      "clip": "DJI_0008",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 440.0,
+        "wall_datetime": "2020-06-20 16:39:32",
+        "sample_grid_s": 440.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 445.0,
+          "wall_datetime": "2020-06-20 16:39:37",
+          "sample_grid_s": 445.0,
+          "vehicle_count_actual": 285.0,
+          "vehicle_count_pred_raw": 283.2455139160156,
+          "vehicle_count_pred": 283.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 46,
+      "clip": "DJI_0008",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 445.0,
+        "wall_datetime": "2020-06-20 16:39:37",
+        "sample_grid_s": 445.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 450.0,
+          "wall_datetime": "2020-06-20 16:39:42",
+          "sample_grid_s": 450.0,
+          "vehicle_count_actual": 285.0,
+          "vehicle_count_pred_raw": 283.13720703125,
+          "vehicle_count_pred": 283.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 47,
+      "clip": "DJI_0009",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 365.0,
+        "wall_datetime": "2020-06-20 17:16:05",
+        "sample_grid_s": 365.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 370.0,
+          "wall_datetime": "2020-06-20 17:16:10",
+          "sample_grid_s": 370.0,
+          "vehicle_count_actual": 231.0,
+          "vehicle_count_pred_raw": 228.5814208984375,
+          "vehicle_count_pred": 229.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 48,
+      "clip": "DJI_0009",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 370.0,
+        "wall_datetime": "2020-06-20 17:16:10",
+        "sample_grid_s": 370.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 375.0,
+          "wall_datetime": "2020-06-20 17:16:15",
+          "sample_grid_s": 375.0,
+          "vehicle_count_actual": 230.0,
+          "vehicle_count_pred_raw": 229.1125030517578,
+          "vehicle_count_pred": 229.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 49,
+      "clip": "DJI_0009",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 375.0,
+        "wall_datetime": "2020-06-20 17:16:15",
+        "sample_grid_s": 375.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 380.0,
+          "wall_datetime": "2020-06-20 17:16:20",
+          "sample_grid_s": 380.0,
+          "vehicle_count_actual": 229.0,
+          "vehicle_count_pred_raw": 229.3856201171875,
+          "vehicle_count_pred": 229.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 50,
+      "clip": "DJI_0009",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 380.0,
+        "wall_datetime": "2020-06-20 17:16:20",
+        "sample_grid_s": 380.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 385.0,
+          "wall_datetime": "2020-06-20 17:16:25",
+          "sample_grid_s": 385.0,
+          "vehicle_count_actual": 228.0,
+          "vehicle_count_pred_raw": 229.4862060546875,
+          "vehicle_count_pred": 229.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 51,
+      "clip": "DJI_0011",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 260.0,
+        "wall_datetime": "2020-06-20 17:25:58",
+        "sample_grid_s": 260.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 265.0,
+          "wall_datetime": "2020-06-20 17:26:03",
+          "sample_grid_s": 265.0,
+          "vehicle_count_actual": 246.0,
+          "vehicle_count_pred_raw": 245.00390625,
+          "vehicle_count_pred": 245.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 52,
+      "clip": "DJI_0012",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 420.0,
+        "wall_datetime": "2020-08-08 10:15:03",
+        "sample_grid_s": 420.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 425.0,
+          "wall_datetime": "2020-08-08 10:15:08",
+          "sample_grid_s": 425.0,
+          "vehicle_count_actual": 213.0,
+          "vehicle_count_pred_raw": 212.4057159423828,
+          "vehicle_count_pred": 212.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 53,
+      "clip": "DJI_0012",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 425.0,
+        "wall_datetime": "2020-08-08 10:15:08",
+        "sample_grid_s": 425.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 430.0,
+          "wall_datetime": "2020-08-08 10:15:13",
+          "sample_grid_s": 430.0,
+          "vehicle_count_actual": 213.0,
+          "vehicle_count_pred_raw": 212.44403076171875,
+          "vehicle_count_pred": 212.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 54,
+      "clip": "DJI_0012",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 430.0,
+        "wall_datetime": "2020-08-08 10:15:13",
+        "sample_grid_s": 430.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 435.0,
+          "wall_datetime": "2020-08-08 10:15:18",
+          "sample_grid_s": 435.0,
+          "vehicle_count_actual": 213.0,
+          "vehicle_count_pred_raw": 212.48211669921875,
+          "vehicle_count_pred": 212.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 55,
+      "clip": "DJI_0012",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 435.0,
+        "wall_datetime": "2020-08-08 10:15:18",
+        "sample_grid_s": 435.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 440.0,
+          "wall_datetime": "2020-08-08 10:15:23",
+          "sample_grid_s": 440.0,
+          "vehicle_count_actual": 213.0,
+          "vehicle_count_pred_raw": 212.51980590820312,
+          "vehicle_count_pred": 213.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 56,
+      "clip": "DJI_0012",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 440.0,
+        "wall_datetime": "2020-08-08 10:15:23",
+        "sample_grid_s": 440.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 445.0,
+          "wall_datetime": "2020-08-08 10:15:28",
+          "sample_grid_s": 445.0,
+          "vehicle_count_actual": 213.0,
+          "vehicle_count_pred_raw": 212.55650329589844,
+          "vehicle_count_pred": 213.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 57,
+      "clip": "DJI_0012",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 445.0,
+        "wall_datetime": "2020-08-08 10:15:28",
+        "sample_grid_s": 445.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 450.0,
+          "wall_datetime": "2020-08-08 10:15:33",
+          "sample_grid_s": 450.0,
+          "vehicle_count_actual": 214.0,
+          "vehicle_count_pred_raw": 212.59397888183594,
+          "vehicle_count_pred": 213.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 58,
+      "clip": "DJI_0013",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 350.0,
+        "wall_datetime": "2020-08-08 10:21:27",
+        "sample_grid_s": 350.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 355.0,
+          "wall_datetime": "2020-08-08 10:21:32",
+          "sample_grid_s": 355.0,
+          "vehicle_count_actual": 224.0,
+          "vehicle_count_pred_raw": 222.07627868652344,
+          "vehicle_count_pred": 222.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 59,
+      "clip": "DJI_0013",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 355.0,
+        "wall_datetime": "2020-08-08 10:21:32",
+        "sample_grid_s": 355.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 360.0,
+          "wall_datetime": "2020-08-08 10:21:37",
+          "sample_grid_s": 360.0,
+          "vehicle_count_actual": 224.0,
+          "vehicle_count_pred_raw": 222.33192443847656,
+          "vehicle_count_pred": 222.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 60,
+      "clip": "DJI_0013",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 360.0,
+        "wall_datetime": "2020-08-08 10:21:37",
+        "sample_grid_s": 360.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 365.0,
+          "wall_datetime": "2020-08-08 10:21:42",
+          "sample_grid_s": 365.0,
+          "vehicle_count_actual": 224.0,
+          "vehicle_count_pred_raw": 222.61334228515625,
+          "vehicle_count_pred": 223.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 61,
+      "clip": "DJI_0013",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 365.0,
+        "wall_datetime": "2020-08-08 10:21:42",
+        "sample_grid_s": 365.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 370.0,
+          "wall_datetime": "2020-08-08 10:21:47",
+          "sample_grid_s": 370.0,
+          "vehicle_count_actual": 224.0,
+          "vehicle_count_pred_raw": 222.77420043945312,
+          "vehicle_count_pred": 223.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 62,
+      "clip": "DJI_0014",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 395.0,
+        "wall_datetime": "2020-08-08 10:33:16",
+        "sample_grid_s": 395.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 400.0,
+          "wall_datetime": "2020-08-08 10:33:21",
+          "sample_grid_s": 400.0,
+          "vehicle_count_actual": 234.0,
+          "vehicle_count_pred_raw": 233.97149658203125,
+          "vehicle_count_pred": 234.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 63,
+      "clip": "DJI_0014",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 400.0,
+        "wall_datetime": "2020-08-08 10:33:21",
+        "sample_grid_s": 400.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 405.0,
+          "wall_datetime": "2020-08-08 10:33:26",
+          "sample_grid_s": 405.0,
+          "vehicle_count_actual": 234.0,
+          "vehicle_count_pred_raw": 233.93118286132812,
+          "vehicle_count_pred": 234.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 64,
+      "clip": "DJI_0014",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 405.0,
+        "wall_datetime": "2020-08-08 10:33:26",
+        "sample_grid_s": 405.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 410.0,
+          "wall_datetime": "2020-08-08 10:33:31",
+          "sample_grid_s": 410.0,
+          "vehicle_count_actual": 234.0,
+          "vehicle_count_pred_raw": 233.90371704101562,
+          "vehicle_count_pred": 234.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 65,
+      "clip": "DJI_0014",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 410.0,
+        "wall_datetime": "2020-08-08 10:33:31",
+        "sample_grid_s": 410.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 415.0,
+          "wall_datetime": "2020-08-08 10:33:36",
+          "sample_grid_s": 415.0,
+          "vehicle_count_actual": 234.0,
+          "vehicle_count_pred_raw": 233.78515625,
+          "vehicle_count_pred": 234.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 66,
+      "clip": "DJI_0014",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 415.0,
+        "wall_datetime": "2020-08-08 10:33:36",
+        "sample_grid_s": 415.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 420.0,
+          "wall_datetime": "2020-08-08 10:33:41",
+          "sample_grid_s": 420.0,
+          "vehicle_count_actual": 233.0,
+          "vehicle_count_pred_raw": 233.6785888671875,
+          "vehicle_count_pred": 234.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 67,
+      "clip": "DJI_0015",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 460.0,
+        "wall_datetime": "2020-08-08 10:41:29",
+        "sample_grid_s": 460.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 465.0,
+          "wall_datetime": "2020-08-08 10:41:34",
+          "sample_grid_s": 465.0,
+          "vehicle_count_actual": 240.0,
+          "vehicle_count_pred_raw": 237.61131286621094,
+          "vehicle_count_pred": 238.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 68,
+      "clip": "DJI_0015",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 465.0,
+        "wall_datetime": "2020-08-08 10:41:34",
+        "sample_grid_s": 465.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 470.0,
+          "wall_datetime": "2020-08-08 10:41:39",
+          "sample_grid_s": 470.0,
+          "vehicle_count_actual": 240.0,
+          "vehicle_count_pred_raw": 237.99244689941406,
+          "vehicle_count_pred": 238.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 69,
+      "clip": "DJI_0015",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 470.0,
+        "wall_datetime": "2020-08-08 10:41:39",
+        "sample_grid_s": 470.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 475.0,
+          "wall_datetime": "2020-08-08 10:41:44",
+          "sample_grid_s": 475.0,
+          "vehicle_count_actual": 238.0,
+          "vehicle_count_pred_raw": 238.34884643554688,
+          "vehicle_count_pred": 238.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 70,
+      "clip": "DJI_0015",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 475.0,
+        "wall_datetime": "2020-08-08 10:41:44",
+        "sample_grid_s": 475.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 480.0,
+          "wall_datetime": "2020-08-08 10:41:49",
+          "sample_grid_s": 480.0,
+          "vehicle_count_actual": 237.0,
+          "vehicle_count_pred_raw": 238.4503173828125,
+          "vehicle_count_pred": 238.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 71,
+      "clip": "DJI_0015",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 480.0,
+        "wall_datetime": "2020-08-08 10:41:49",
+        "sample_grid_s": 480.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 485.0,
+          "wall_datetime": "2020-08-08 10:41:54",
+          "sample_grid_s": 485.0,
+          "vehicle_count_actual": 238.0,
+          "vehicle_count_pred_raw": 238.34451293945312,
+          "vehicle_count_pred": 238.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 72,
+      "clip": "DJI_0015",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 485.0,
+        "wall_datetime": "2020-08-08 10:41:54",
+        "sample_grid_s": 485.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 490.0,
+          "wall_datetime": "2020-08-08 10:41:59",
+          "sample_grid_s": 490.0,
+          "vehicle_count_actual": 240.0,
+          "vehicle_count_pred_raw": 238.1104278564453,
+          "vehicle_count_pred": 238.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 73,
+      "clip": "DJI_0015",
+      "window_index_in_clip": 6,
+      "context_end": {
+        "relative_time_s": 490.0,
+        "wall_datetime": "2020-08-08 10:41:59",
+        "sample_grid_s": 490.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 495.0,
+          "wall_datetime": "2020-08-08 10:42:04",
+          "sample_grid_s": 495.0,
+          "vehicle_count_actual": 239.0,
+          "vehicle_count_pred_raw": 238.15328979492188,
+          "vehicle_count_pred": 238.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 74,
+      "clip": "DJI_0015",
+      "window_index_in_clip": 7,
+      "context_end": {
+        "relative_time_s": 495.0,
+        "wall_datetime": "2020-08-08 10:42:04",
+        "sample_grid_s": 495.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 500.0,
+          "wall_datetime": "2020-08-08 10:42:09",
+          "sample_grid_s": 500.0,
+          "vehicle_count_actual": 238.0,
+          "vehicle_count_pred_raw": 238.1932373046875,
+          "vehicle_count_pred": 238.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 75,
+      "clip": "DJI_0016",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 395.0,
+        "wall_datetime": "2020-08-08 10:53:27",
+        "sample_grid_s": 395.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 400.0,
+          "wall_datetime": "2020-08-08 10:53:32",
+          "sample_grid_s": 400.0,
+          "vehicle_count_actual": 243.0,
+          "vehicle_count_pred_raw": 243.7079620361328,
+          "vehicle_count_pred": 244.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 76,
+      "clip": "DJI_0016",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 400.0,
+        "wall_datetime": "2020-08-08 10:53:32",
+        "sample_grid_s": 400.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 405.0,
+          "wall_datetime": "2020-08-08 10:53:37",
+          "sample_grid_s": 405.0,
+          "vehicle_count_actual": 243.0,
+          "vehicle_count_pred_raw": 243.4986572265625,
+          "vehicle_count_pred": 243.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 77,
+      "clip": "DJI_0016",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 405.0,
+        "wall_datetime": "2020-08-08 10:53:37",
+        "sample_grid_s": 405.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 410.0,
+          "wall_datetime": "2020-08-08 10:53:42",
+          "sample_grid_s": 410.0,
+          "vehicle_count_actual": 242.0,
+          "vehicle_count_pred_raw": 243.21359252929688,
+          "vehicle_count_pred": 243.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 78,
+      "clip": "DJI_0016",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 410.0,
+        "wall_datetime": "2020-08-08 10:53:42",
+        "sample_grid_s": 410.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 415.0,
+          "wall_datetime": "2020-08-08 10:53:47",
+          "sample_grid_s": 415.0,
+          "vehicle_count_actual": 242.0,
+          "vehicle_count_pred_raw": 242.8424530029297,
+          "vehicle_count_pred": 243.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 79,
+      "clip": "DJI_0016",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 415.0,
+        "wall_datetime": "2020-08-08 10:53:47",
+        "sample_grid_s": 415.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 420.0,
+          "wall_datetime": "2020-08-08 10:53:52",
+          "sample_grid_s": 420.0,
+          "vehicle_count_actual": 241.0,
+          "vehicle_count_pred_raw": 242.4624786376953,
+          "vehicle_count_pred": 242.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 80,
+      "clip": "DJI_0017",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 420.0,
+        "wall_datetime": "2020-08-08 11:01:01",
+        "sample_grid_s": 420.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 425.0,
+          "wall_datetime": "2020-08-08 11:01:06",
+          "sample_grid_s": 425.0,
+          "vehicle_count_actual": 245.0,
+          "vehicle_count_pred_raw": 242.1341552734375,
+          "vehicle_count_pred": 242.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 81,
+      "clip": "DJI_0017",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 425.0,
+        "wall_datetime": "2020-08-08 11:01:06",
+        "sample_grid_s": 425.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 430.0,
+          "wall_datetime": "2020-08-08 11:01:11",
+          "sample_grid_s": 430.0,
+          "vehicle_count_actual": 245.0,
+          "vehicle_count_pred_raw": 242.64659118652344,
+          "vehicle_count_pred": 243.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 82,
+      "clip": "DJI_0017",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 430.0,
+        "wall_datetime": "2020-08-08 11:01:11",
+        "sample_grid_s": 430.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 435.0,
+          "wall_datetime": "2020-08-08 11:01:16",
+          "sample_grid_s": 435.0,
+          "vehicle_count_actual": 245.0,
+          "vehicle_count_pred_raw": 243.11541748046875,
+          "vehicle_count_pred": 243.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 83,
+      "clip": "DJI_0017",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 435.0,
+        "wall_datetime": "2020-08-08 11:01:16",
+        "sample_grid_s": 435.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 440.0,
+          "wall_datetime": "2020-08-08 11:01:21",
+          "sample_grid_s": 440.0,
+          "vehicle_count_actual": 245.0,
+          "vehicle_count_pred_raw": 243.53797912597656,
+          "vehicle_count_pred": 244.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 84,
+      "clip": "DJI_0017",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 440.0,
+        "wall_datetime": "2020-08-08 11:01:21",
+        "sample_grid_s": 440.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 445.0,
+          "wall_datetime": "2020-08-08 11:01:26",
+          "sample_grid_s": 445.0,
+          "vehicle_count_actual": 244.0,
+          "vehicle_count_pred_raw": 243.83322143554688,
+          "vehicle_count_pred": 244.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 85,
+      "clip": "DJI_0017",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 445.0,
+        "wall_datetime": "2020-08-08 11:01:26",
+        "sample_grid_s": 445.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 450.0,
+          "wall_datetime": "2020-08-08 11:01:31",
+          "sample_grid_s": 450.0,
+          "vehicle_count_actual": 244.0,
+          "vehicle_count_pred_raw": 243.9021759033203,
+          "vehicle_count_pred": 244.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 86,
+      "clip": "DJI_0018",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 400.0,
+        "wall_datetime": "2020-08-08 11:20:00",
+        "sample_grid_s": 400.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 405.0,
+          "wall_datetime": "2020-08-08 11:20:05",
+          "sample_grid_s": 405.0,
+          "vehicle_count_actual": 235.0,
+          "vehicle_count_pred_raw": 233.09912109375,
+          "vehicle_count_pred": 233.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 87,
+      "clip": "DJI_0018",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 405.0,
+        "wall_datetime": "2020-08-08 11:20:05",
+        "sample_grid_s": 405.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 410.0,
+          "wall_datetime": "2020-08-08 11:20:10",
+          "sample_grid_s": 410.0,
+          "vehicle_count_actual": 234.0,
+          "vehicle_count_pred_raw": 233.4793701171875,
+          "vehicle_count_pred": 233.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 88,
+      "clip": "DJI_0018",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 410.0,
+        "wall_datetime": "2020-08-08 11:20:10",
+        "sample_grid_s": 410.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 415.0,
+          "wall_datetime": "2020-08-08 11:20:15",
+          "sample_grid_s": 415.0,
+          "vehicle_count_actual": 235.0,
+          "vehicle_count_pred_raw": 233.71151733398438,
+          "vehicle_count_pred": 234.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 89,
+      "clip": "DJI_0018",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 415.0,
+        "wall_datetime": "2020-08-08 11:20:15",
+        "sample_grid_s": 415.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 420.0,
+          "wall_datetime": "2020-08-08 11:20:20",
+          "sample_grid_s": 420.0,
+          "vehicle_count_actual": 236.0,
+          "vehicle_count_pred_raw": 234.00003051757812,
+          "vehicle_count_pred": 234.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 90,
+      "clip": "DJI_0018",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 420.0,
+        "wall_datetime": "2020-08-08 11:20:20",
+        "sample_grid_s": 420.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 425.0,
+          "wall_datetime": "2020-08-08 11:20:25",
+          "sample_grid_s": 425.0,
+          "vehicle_count_actual": 236.0,
+          "vehicle_count_pred_raw": 234.32431030273438,
+          "vehicle_count_pred": 234.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 91,
+      "clip": "DJI_0018",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 425.0,
+        "wall_datetime": "2020-08-08 11:20:25",
+        "sample_grid_s": 425.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 430.0,
+          "wall_datetime": "2020-08-08 11:20:30",
+          "sample_grid_s": 430.0,
+          "vehicle_count_actual": 237.0,
+          "vehicle_count_pred_raw": 234.58917236328125,
+          "vehicle_count_pred": 235.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 92,
+      "clip": "DJI_0019",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 375.0,
+        "wall_datetime": "2020-08-08 11:27:53",
+        "sample_grid_s": 375.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 380.0,
+          "wall_datetime": "2020-08-08 11:27:58",
+          "sample_grid_s": 380.0,
+          "vehicle_count_actual": 263.0,
+          "vehicle_count_pred_raw": 263.9169616699219,
+          "vehicle_count_pred": 264.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 93,
+      "clip": "DJI_0019",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 380.0,
+        "wall_datetime": "2020-08-08 11:27:58",
+        "sample_grid_s": 380.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 385.0,
+          "wall_datetime": "2020-08-08 11:28:03",
+          "sample_grid_s": 385.0,
+          "vehicle_count_actual": 262.0,
+          "vehicle_count_pred_raw": 263.2880554199219,
+          "vehicle_count_pred": 263.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 94,
+      "clip": "DJI_0019",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 385.0,
+        "wall_datetime": "2020-08-08 11:28:03",
+        "sample_grid_s": 385.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 390.0,
+          "wall_datetime": "2020-08-08 11:28:08",
+          "sample_grid_s": 390.0,
+          "vehicle_count_actual": 263.0,
+          "vehicle_count_pred_raw": 262.69342041015625,
+          "vehicle_count_pred": 263.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 95,
+      "clip": "DJI_0019",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 390.0,
+        "wall_datetime": "2020-08-08 11:28:08",
+        "sample_grid_s": 390.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 395.0,
+          "wall_datetime": "2020-08-08 11:28:13",
+          "sample_grid_s": 395.0,
+          "vehicle_count_actual": 263.0,
+          "vehicle_count_pred_raw": 262.3016662597656,
+          "vehicle_count_pred": 262.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 96,
+      "clip": "DJI_0019",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 395.0,
+        "wall_datetime": "2020-08-08 11:28:13",
+        "sample_grid_s": 395.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 400.0,
+          "wall_datetime": "2020-08-08 11:28:18",
+          "sample_grid_s": 400.0,
+          "vehicle_count_actual": 263.0,
+          "vehicle_count_pred_raw": 262.0000305175781,
+          "vehicle_count_pred": 262.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 97,
+      "clip": "DJI_0020",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 400.0,
+        "wall_datetime": "2020-08-08 11:41:22",
+        "sample_grid_s": 400.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 405.0,
+          "wall_datetime": "2020-08-08 11:41:27",
+          "sample_grid_s": 405.0,
+          "vehicle_count_actual": 245.0,
+          "vehicle_count_pred_raw": 244.13632202148438,
+          "vehicle_count_pred": 244.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 98,
+      "clip": "DJI_0020",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 405.0,
+        "wall_datetime": "2020-08-08 11:41:27",
+        "sample_grid_s": 405.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 410.0,
+          "wall_datetime": "2020-08-08 11:41:32",
+          "sample_grid_s": 410.0,
+          "vehicle_count_actual": 245.0,
+          "vehicle_count_pred_raw": 244.22291564941406,
+          "vehicle_count_pred": 244.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 99,
+      "clip": "DJI_0020",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 410.0,
+        "wall_datetime": "2020-08-08 11:41:32",
+        "sample_grid_s": 410.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 415.0,
+          "wall_datetime": "2020-08-08 11:41:37",
+          "sample_grid_s": 415.0,
+          "vehicle_count_actual": 246.0,
+          "vehicle_count_pred_raw": 244.30270385742188,
+          "vehicle_count_pred": 244.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 100,
+      "clip": "DJI_0020",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 415.0,
+        "wall_datetime": "2020-08-08 11:41:37",
+        "sample_grid_s": 415.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 420.0,
+          "wall_datetime": "2020-08-08 11:41:42",
+          "sample_grid_s": 420.0,
+          "vehicle_count_actual": 246.0,
+          "vehicle_count_pred_raw": 244.40438842773438,
+          "vehicle_count_pred": 244.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 101,
+      "clip": "DJI_0020",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 420.0,
+        "wall_datetime": "2020-08-08 11:41:42",
+        "sample_grid_s": 420.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 425.0,
+          "wall_datetime": "2020-08-08 11:41:47",
+          "sample_grid_s": 425.0,
+          "vehicle_count_actual": 246.0,
+          "vehicle_count_pred_raw": 244.54217529296875,
+          "vehicle_count_pred": 245.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 102,
+      "clip": "DJI_0021",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 300.0,
+        "wall_datetime": "2020-08-08 11:46:52",
+        "sample_grid_s": 300.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 305.0,
+          "wall_datetime": "2020-08-08 11:46:57",
+          "sample_grid_s": 305.0,
+          "vehicle_count_actual": 241.0,
+          "vehicle_count_pred_raw": 240.0447998046875,
+          "vehicle_count_pred": 240.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 103,
+      "clip": "DJI_0021",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 305.0,
+        "wall_datetime": "2020-08-08 11:46:57",
+        "sample_grid_s": 305.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 310.0,
+          "wall_datetime": "2020-08-08 11:47:02",
+          "sample_grid_s": 310.0,
+          "vehicle_count_actual": 241.0,
+          "vehicle_count_pred_raw": 240.16380310058594,
+          "vehicle_count_pred": 240.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 104,
+      "clip": "DJI_0022",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 405.0,
+        "wall_datetime": "2020-08-08 17:23:32",
+        "sample_grid_s": 405.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 410.0,
+          "wall_datetime": "2020-08-08 17:23:37",
+          "sample_grid_s": 410.0,
+          "vehicle_count_actual": 300.0,
+          "vehicle_count_pred_raw": 300.3412170410156,
+          "vehicle_count_pred": 300.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 105,
+      "clip": "DJI_0022",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 410.0,
+        "wall_datetime": "2020-08-08 17:23:37",
+        "sample_grid_s": 410.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 415.0,
+          "wall_datetime": "2020-08-08 17:23:42",
+          "sample_grid_s": 415.0,
+          "vehicle_count_actual": 300.0,
+          "vehicle_count_pred_raw": 300.1622619628906,
+          "vehicle_count_pred": 300.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 106,
+      "clip": "DJI_0022",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 415.0,
+        "wall_datetime": "2020-08-08 17:23:42",
+        "sample_grid_s": 415.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 420.0,
+          "wall_datetime": "2020-08-08 17:23:47",
+          "sample_grid_s": 420.0,
+          "vehicle_count_actual": 300.0,
+          "vehicle_count_pred_raw": 299.9883728027344,
+          "vehicle_count_pred": 300.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 107,
+      "clip": "DJI_0022",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 420.0,
+        "wall_datetime": "2020-08-08 17:23:47",
+        "sample_grid_s": 420.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 425.0,
+          "wall_datetime": "2020-08-08 17:23:52",
+          "sample_grid_s": 425.0,
+          "vehicle_count_actual": 301.0,
+          "vehicle_count_pred_raw": 299.7709045410156,
+          "vehicle_count_pred": 300.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 108,
+      "clip": "DJI_0022",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 425.0,
+        "wall_datetime": "2020-08-08 17:23:52",
+        "sample_grid_s": 425.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 430.0,
+          "wall_datetime": "2020-08-08 17:23:57",
+          "sample_grid_s": 430.0,
+          "vehicle_count_actual": 301.0,
+          "vehicle_count_pred_raw": 299.6820983886719,
+          "vehicle_count_pred": 300.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 109,
+      "clip": "DJI_0022",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 430.0,
+        "wall_datetime": "2020-08-08 17:23:57",
+        "sample_grid_s": 430.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 435.0,
+          "wall_datetime": "2020-08-08 17:24:02",
+          "sample_grid_s": 435.0,
+          "vehicle_count_actual": 302.0,
+          "vehicle_count_pred_raw": 299.7229309082031,
+          "vehicle_count_pred": 300.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 110,
+      "clip": "DJI_0023",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 345.0,
+        "wall_datetime": "2020-08-08 17:29:54",
+        "sample_grid_s": 345.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 350.0,
+          "wall_datetime": "2020-08-08 17:29:59",
+          "sample_grid_s": 350.0,
+          "vehicle_count_actual": 311.0,
+          "vehicle_count_pred_raw": 311.7381591796875,
+          "vehicle_count_pred": 312.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 111,
+      "clip": "DJI_0023",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 350.0,
+        "wall_datetime": "2020-08-08 17:29:59",
+        "sample_grid_s": 350.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 355.0,
+          "wall_datetime": "2020-08-08 17:30:04",
+          "sample_grid_s": 355.0,
+          "vehicle_count_actual": 310.0,
+          "vehicle_count_pred_raw": 311.7730407714844,
+          "vehicle_count_pred": 312.0,
+          "error": 2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 112,
+      "clip": "DJI_0023",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 355.0,
+        "wall_datetime": "2020-08-08 17:30:04",
+        "sample_grid_s": 355.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 360.0,
+          "wall_datetime": "2020-08-08 17:30:09",
+          "sample_grid_s": 360.0,
+          "vehicle_count_actual": 311.0,
+          "vehicle_count_pred_raw": 311.8825378417969,
+          "vehicle_count_pred": 312.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 113,
+      "clip": "DJI_0024",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 440.0,
+        "wall_datetime": "2020-08-08 17:40:40",
+        "sample_grid_s": 440.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 445.0,
+          "wall_datetime": "2020-08-08 17:40:45",
+          "sample_grid_s": 445.0,
+          "vehicle_count_actual": 324.0,
+          "vehicle_count_pred_raw": 321.4920349121094,
+          "vehicle_count_pred": 321.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 114,
+      "clip": "DJI_0024",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 445.0,
+        "wall_datetime": "2020-08-08 17:40:45",
+        "sample_grid_s": 445.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 450.0,
+          "wall_datetime": "2020-08-08 17:40:50",
+          "sample_grid_s": 450.0,
+          "vehicle_count_actual": 324.0,
+          "vehicle_count_pred_raw": 321.2457580566406,
+          "vehicle_count_pred": 321.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 115,
+      "clip": "DJI_0024",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 450.0,
+        "wall_datetime": "2020-08-08 17:40:50",
+        "sample_grid_s": 450.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 455.0,
+          "wall_datetime": "2020-08-08 17:40:55",
+          "sample_grid_s": 455.0,
+          "vehicle_count_actual": 324.0,
+          "vehicle_count_pred_raw": 321.0083312988281,
+          "vehicle_count_pred": 321.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 116,
+      "clip": "DJI_0024",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 455.0,
+        "wall_datetime": "2020-08-08 17:40:55",
+        "sample_grid_s": 455.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 460.0,
+          "wall_datetime": "2020-08-08 17:41:00",
+          "sample_grid_s": 460.0,
+          "vehicle_count_actual": 325.0,
+          "vehicle_count_pred_raw": 320.7504577636719,
+          "vehicle_count_pred": 321.0,
+          "error": -4.0,
+          "abs_error": 4.0
+        }
+      ]
+    },
+    {
+      "sample_index": 117,
+      "clip": "DJI_0024",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 460.0,
+        "wall_datetime": "2020-08-08 17:41:00",
+        "sample_grid_s": 460.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 465.0,
+          "wall_datetime": "2020-08-08 17:41:05",
+          "sample_grid_s": 465.0,
+          "vehicle_count_actual": 325.0,
+          "vehicle_count_pred_raw": 320.5998840332031,
+          "vehicle_count_pred": 321.0,
+          "error": -4.0,
+          "abs_error": 4.0
+        }
+      ]
+    },
+    {
+      "sample_index": 118,
+      "clip": "DJI_0024",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 465.0,
+        "wall_datetime": "2020-08-08 17:41:05",
+        "sample_grid_s": 465.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 470.0,
+          "wall_datetime": "2020-08-08 17:41:10",
+          "sample_grid_s": 470.0,
+          "vehicle_count_actual": 326.0,
+          "vehicle_count_pred_raw": 320.5857238769531,
+          "vehicle_count_pred": 321.0,
+          "error": -5.0,
+          "abs_error": 5.0
+        }
+      ]
+    },
+    {
+      "sample_index": 119,
+      "clip": "DJI_0024",
+      "window_index_in_clip": 6,
+      "context_end": {
+        "relative_time_s": 470.0,
+        "wall_datetime": "2020-08-08 17:41:10",
+        "sample_grid_s": 470.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 475.0,
+          "wall_datetime": "2020-08-08 17:41:15",
+          "sample_grid_s": 475.0,
+          "vehicle_count_actual": 327.0,
+          "vehicle_count_pred_raw": 320.7051696777344,
+          "vehicle_count_pred": 321.0,
+          "error": -6.0,
+          "abs_error": 6.0
+        }
+      ]
+    },
+    {
+      "sample_index": 120,
+      "clip": "DJI_0025",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 465.0,
+        "wall_datetime": "2020-08-08 17:49:04",
+        "sample_grid_s": 465.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 470.0,
+          "wall_datetime": "2020-08-08 17:49:09",
+          "sample_grid_s": 470.0,
+          "vehicle_count_actual": 324.0,
+          "vehicle_count_pred_raw": 320.93402099609375,
+          "vehicle_count_pred": 321.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 121,
+      "clip": "DJI_0025",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 470.0,
+        "wall_datetime": "2020-08-08 17:49:09",
+        "sample_grid_s": 470.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 475.0,
+          "wall_datetime": "2020-08-08 17:49:14",
+          "sample_grid_s": 475.0,
+          "vehicle_count_actual": 323.0,
+          "vehicle_count_pred_raw": 320.7428283691406,
+          "vehicle_count_pred": 321.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 122,
+      "clip": "DJI_0025",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 475.0,
+        "wall_datetime": "2020-08-08 17:49:14",
+        "sample_grid_s": 475.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 480.0,
+          "wall_datetime": "2020-08-08 17:49:19",
+          "sample_grid_s": 480.0,
+          "vehicle_count_actual": 324.0,
+          "vehicle_count_pred_raw": 320.4670104980469,
+          "vehicle_count_pred": 320.0,
+          "error": -4.0,
+          "abs_error": 4.0
+        }
+      ]
+    },
+    {
+      "sample_index": 123,
+      "clip": "DJI_0025",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 480.0,
+        "wall_datetime": "2020-08-08 17:49:19",
+        "sample_grid_s": 480.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 485.0,
+          "wall_datetime": "2020-08-08 17:49:24",
+          "sample_grid_s": 485.0,
+          "vehicle_count_actual": 325.0,
+          "vehicle_count_pred_raw": 320.2317810058594,
+          "vehicle_count_pred": 320.0,
+          "error": -5.0,
+          "abs_error": 5.0
+        }
+      ]
+    },
+    {
+      "sample_index": 124,
+      "clip": "DJI_0025",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 485.0,
+        "wall_datetime": "2020-08-08 17:49:24",
+        "sample_grid_s": 485.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 490.0,
+          "wall_datetime": "2020-08-08 17:49:29",
+          "sample_grid_s": 490.0,
+          "vehicle_count_actual": 325.0,
+          "vehicle_count_pred_raw": 320.11895751953125,
+          "vehicle_count_pred": 320.0,
+          "error": -5.0,
+          "abs_error": 5.0
+        }
+      ]
+    },
+    {
+      "sample_index": 125,
+      "clip": "DJI_0025",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 490.0,
+        "wall_datetime": "2020-08-08 17:49:29",
+        "sample_grid_s": 490.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 495.0,
+          "wall_datetime": "2020-08-08 17:49:34",
+          "sample_grid_s": 495.0,
+          "vehicle_count_actual": 324.0,
+          "vehicle_count_pred_raw": 320.0889587402344,
+          "vehicle_count_pred": 320.0,
+          "error": -4.0,
+          "abs_error": 4.0
+        }
+      ]
+    },
+    {
+      "sample_index": 126,
+      "clip": "DJI_0025",
+      "window_index_in_clip": 6,
+      "context_end": {
+        "relative_time_s": 495.0,
+        "wall_datetime": "2020-08-08 17:49:34",
+        "sample_grid_s": 495.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 500.0,
+          "wall_datetime": "2020-08-08 17:49:39",
+          "sample_grid_s": 500.0,
+          "vehicle_count_actual": 324.0,
+          "vehicle_count_pred_raw": 319.9806823730469,
+          "vehicle_count_pred": 320.0,
+          "error": -4.0,
+          "abs_error": 4.0
+        }
+      ]
+    },
+    {
+      "sample_index": 127,
+      "clip": "DJI_0025",
+      "window_index_in_clip": 7,
+      "context_end": {
+        "relative_time_s": 500.0,
+        "wall_datetime": "2020-08-08 17:49:39",
+        "sample_grid_s": 500.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 505.0,
+          "wall_datetime": "2020-08-08 17:49:44",
+          "sample_grid_s": 505.0,
+          "vehicle_count_actual": 324.0,
+          "vehicle_count_pred_raw": 319.864013671875,
+          "vehicle_count_pred": 320.0,
+          "error": -4.0,
+          "abs_error": 4.0
+        }
+      ]
+    },
+    {
+      "sample_index": 128,
+      "clip": "DJI_0026",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 390.0,
+        "wall_datetime": "2020-08-08 18:01:03",
+        "sample_grid_s": 390.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 395.0,
+          "wall_datetime": "2020-08-08 18:01:08",
+          "sample_grid_s": 395.0,
+          "vehicle_count_actual": 325.0,
+          "vehicle_count_pred_raw": 324.1795349121094,
+          "vehicle_count_pred": 324.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 129,
+      "clip": "DJI_0026",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 395.0,
+        "wall_datetime": "2020-08-08 18:01:08",
+        "sample_grid_s": 395.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 400.0,
+          "wall_datetime": "2020-08-08 18:01:13",
+          "sample_grid_s": 400.0,
+          "vehicle_count_actual": 326.0,
+          "vehicle_count_pred_raw": 323.8108825683594,
+          "vehicle_count_pred": 324.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 130,
+      "clip": "DJI_0026",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 400.0,
+        "wall_datetime": "2020-08-08 18:01:13",
+        "sample_grid_s": 400.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 405.0,
+          "wall_datetime": "2020-08-08 18:01:18",
+          "sample_grid_s": 405.0,
+          "vehicle_count_actual": 327.0,
+          "vehicle_count_pred_raw": 323.4898376464844,
+          "vehicle_count_pred": 323.0,
+          "error": -4.0,
+          "abs_error": 4.0
+        }
+      ]
+    },
+    {
+      "sample_index": 131,
+      "clip": "DJI_0026",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 405.0,
+        "wall_datetime": "2020-08-08 18:01:18",
+        "sample_grid_s": 405.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 410.0,
+          "wall_datetime": "2020-08-08 18:01:23",
+          "sample_grid_s": 410.0,
+          "vehicle_count_actual": 326.0,
+          "vehicle_count_pred_raw": 323.3083190917969,
+          "vehicle_count_pred": 323.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 132,
+      "clip": "DJI_0026",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 410.0,
+        "wall_datetime": "2020-08-08 18:01:23",
+        "sample_grid_s": 410.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 415.0,
+          "wall_datetime": "2020-08-08 18:01:28",
+          "sample_grid_s": 415.0,
+          "vehicle_count_actual": 326.0,
+          "vehicle_count_pred_raw": 323.2163391113281,
+          "vehicle_count_pred": 323.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 133,
+      "clip": "DJI_0027",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 440.0,
+        "wall_datetime": "2020-08-08 18:08:55",
+        "sample_grid_s": 440.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 445.0,
+          "wall_datetime": "2020-08-08 18:09:00",
+          "sample_grid_s": 445.0,
+          "vehicle_count_actual": 323.0,
+          "vehicle_count_pred_raw": 321.26861572265625,
+          "vehicle_count_pred": 321.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 134,
+      "clip": "DJI_0027",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 445.0,
+        "wall_datetime": "2020-08-08 18:09:00",
+        "sample_grid_s": 445.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 450.0,
+          "wall_datetime": "2020-08-08 18:09:05",
+          "sample_grid_s": 450.0,
+          "vehicle_count_actual": 323.0,
+          "vehicle_count_pred_raw": 321.095458984375,
+          "vehicle_count_pred": 321.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 135,
+      "clip": "DJI_0027",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 450.0,
+        "wall_datetime": "2020-08-08 18:09:05",
+        "sample_grid_s": 450.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 455.0,
+          "wall_datetime": "2020-08-08 18:09:10",
+          "sample_grid_s": 455.0,
+          "vehicle_count_actual": 324.0,
+          "vehicle_count_pred_raw": 320.84393310546875,
+          "vehicle_count_pred": 321.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 136,
+      "clip": "DJI_0027",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 455.0,
+        "wall_datetime": "2020-08-08 18:09:10",
+        "sample_grid_s": 455.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 460.0,
+          "wall_datetime": "2020-08-08 18:09:15",
+          "sample_grid_s": 460.0,
+          "vehicle_count_actual": 322.0,
+          "vehicle_count_pred_raw": 320.6316833496094,
+          "vehicle_count_pred": 321.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 137,
+      "clip": "DJI_0027",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 460.0,
+        "wall_datetime": "2020-08-08 18:09:15",
+        "sample_grid_s": 460.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 465.0,
+          "wall_datetime": "2020-08-08 18:09:20",
+          "sample_grid_s": 465.0,
+          "vehicle_count_actual": 321.0,
+          "vehicle_count_pred_raw": 320.3838806152344,
+          "vehicle_count_pred": 320.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 138,
+      "clip": "DJI_0027",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 465.0,
+        "wall_datetime": "2020-08-08 18:09:20",
+        "sample_grid_s": 465.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 470.0,
+          "wall_datetime": "2020-08-08 18:09:25",
+          "sample_grid_s": 470.0,
+          "vehicle_count_actual": 320.0,
+          "vehicle_count_pred_raw": 320.0770568847656,
+          "vehicle_count_pred": 320.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 139,
+      "clip": "DJI_0027",
+      "window_index_in_clip": 6,
+      "context_end": {
+        "relative_time_s": 470.0,
+        "wall_datetime": "2020-08-08 18:09:25",
+        "sample_grid_s": 470.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 475.0,
+          "wall_datetime": "2020-08-08 18:09:30",
+          "sample_grid_s": 475.0,
+          "vehicle_count_actual": 321.0,
+          "vehicle_count_pred_raw": 319.730224609375,
+          "vehicle_count_pred": 320.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 140,
+      "clip": "DJI_0028",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 395.0,
+        "wall_datetime": "2020-08-08 18:20:12",
+        "sample_grid_s": 395.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 400.0,
+          "wall_datetime": "2020-08-08 18:20:17",
+          "sample_grid_s": 400.0,
+          "vehicle_count_actual": 318.0,
+          "vehicle_count_pred_raw": 319.07330322265625,
+          "vehicle_count_pred": 319.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 141,
+      "clip": "DJI_0028",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 400.0,
+        "wall_datetime": "2020-08-08 18:20:17",
+        "sample_grid_s": 400.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 405.0,
+          "wall_datetime": "2020-08-08 18:20:22",
+          "sample_grid_s": 405.0,
+          "vehicle_count_actual": 318.0,
+          "vehicle_count_pred_raw": 318.8868408203125,
+          "vehicle_count_pred": 319.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 142,
+      "clip": "DJI_0028",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 405.0,
+        "wall_datetime": "2020-08-08 18:20:22",
+        "sample_grid_s": 405.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 410.0,
+          "wall_datetime": "2020-08-08 18:20:27",
+          "sample_grid_s": 410.0,
+          "vehicle_count_actual": 318.0,
+          "vehicle_count_pred_raw": 318.658203125,
+          "vehicle_count_pred": 319.0,
+          "error": 1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 143,
+      "clip": "DJI_0028",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 410.0,
+        "wall_datetime": "2020-08-08 18:20:27",
+        "sample_grid_s": 410.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 415.0,
+          "wall_datetime": "2020-08-08 18:20:32",
+          "sample_grid_s": 415.0,
+          "vehicle_count_actual": 318.0,
+          "vehicle_count_pred_raw": 318.3916320800781,
+          "vehicle_count_pred": 318.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 144,
+      "clip": "DJI_0028",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 415.0,
+        "wall_datetime": "2020-08-08 18:20:32",
+        "sample_grid_s": 415.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 420.0,
+          "wall_datetime": "2020-08-08 18:20:37",
+          "sample_grid_s": 420.0,
+          "vehicle_count_actual": 318.0,
+          "vehicle_count_pred_raw": 318.1069030761719,
+          "vehicle_count_pred": 318.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 145,
+      "clip": "DJI_0029",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 450.0,
+        "wall_datetime": "2020-08-08 18:28:14",
+        "sample_grid_s": 450.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 455.0,
+          "wall_datetime": "2020-08-08 18:28:19",
+          "sample_grid_s": 455.0,
+          "vehicle_count_actual": 308.0,
+          "vehicle_count_pred_raw": 307.2657165527344,
+          "vehicle_count_pred": 307.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 146,
+      "clip": "DJI_0029",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 455.0,
+        "wall_datetime": "2020-08-08 18:28:19",
+        "sample_grid_s": 455.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 460.0,
+          "wall_datetime": "2020-08-08 18:28:24",
+          "sample_grid_s": 460.0,
+          "vehicle_count_actual": 308.0,
+          "vehicle_count_pred_raw": 307.2539367675781,
+          "vehicle_count_pred": 307.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 147,
+      "clip": "DJI_0029",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 460.0,
+        "wall_datetime": "2020-08-08 18:28:24",
+        "sample_grid_s": 460.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 465.0,
+          "wall_datetime": "2020-08-08 18:28:29",
+          "sample_grid_s": 465.0,
+          "vehicle_count_actual": 310.0,
+          "vehicle_count_pred_raw": 307.1402893066406,
+          "vehicle_count_pred": 307.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 148,
+      "clip": "DJI_0029",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 465.0,
+        "wall_datetime": "2020-08-08 18:28:29",
+        "sample_grid_s": 465.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 470.0,
+          "wall_datetime": "2020-08-08 18:28:34",
+          "sample_grid_s": 470.0,
+          "vehicle_count_actual": 309.0,
+          "vehicle_count_pred_raw": 307.2013854980469,
+          "vehicle_count_pred": 307.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 149,
+      "clip": "DJI_0029",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 470.0,
+        "wall_datetime": "2020-08-08 18:28:34",
+        "sample_grid_s": 470.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 475.0,
+          "wall_datetime": "2020-08-08 18:28:39",
+          "sample_grid_s": 475.0,
+          "vehicle_count_actual": 309.0,
+          "vehicle_count_pred_raw": 307.2342834472656,
+          "vehicle_count_pred": 307.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 150,
+      "clip": "DJI_0029",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 475.0,
+        "wall_datetime": "2020-08-08 18:28:39",
+        "sample_grid_s": 475.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 480.0,
+          "wall_datetime": "2020-08-08 18:28:44",
+          "sample_grid_s": 480.0,
+          "vehicle_count_actual": 308.0,
+          "vehicle_count_pred_raw": 307.13751220703125,
+          "vehicle_count_pred": 307.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 151,
+      "clip": "DJI_0029",
+      "window_index_in_clip": 6,
+      "context_end": {
+        "relative_time_s": 480.0,
+        "wall_datetime": "2020-08-08 18:28:44",
+        "sample_grid_s": 480.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 485.0,
+          "wall_datetime": "2020-08-08 18:28:49",
+          "sample_grid_s": 485.0,
+          "vehicle_count_actual": 307.0,
+          "vehicle_count_pred_raw": 306.9961242675781,
+          "vehicle_count_pred": 307.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 152,
+      "clip": "DJI_0030",
+      "window_index_in_clip": 0,
+      "context_end": {
+        "relative_time_s": 405.0,
+        "wall_datetime": "2020-08-08 18:38:48",
+        "sample_grid_s": 405.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 410.0,
+          "wall_datetime": "2020-08-08 18:38:53",
+          "sample_grid_s": 410.0,
+          "vehicle_count_actual": 291.0,
+          "vehicle_count_pred_raw": 291.0406799316406,
+          "vehicle_count_pred": 291.0,
+          "error": 0.0,
+          "abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "sample_index": 153,
+      "clip": "DJI_0030",
+      "window_index_in_clip": 1,
+      "context_end": {
+        "relative_time_s": 410.0,
+        "wall_datetime": "2020-08-08 18:38:53",
+        "sample_grid_s": 410.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 415.0,
+          "wall_datetime": "2020-08-08 18:38:58",
+          "sample_grid_s": 415.0,
+          "vehicle_count_actual": 292.0,
+          "vehicle_count_pred_raw": 290.66741943359375,
+          "vehicle_count_pred": 291.0,
+          "error": -1.0,
+          "abs_error": 1.0
+        }
+      ]
+    },
+    {
+      "sample_index": 154,
+      "clip": "DJI_0030",
+      "window_index_in_clip": 2,
+      "context_end": {
+        "relative_time_s": 415.0,
+        "wall_datetime": "2020-08-08 18:38:58",
+        "sample_grid_s": 415.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 420.0,
+          "wall_datetime": "2020-08-08 18:39:03",
+          "sample_grid_s": 420.0,
+          "vehicle_count_actual": 293.0,
+          "vehicle_count_pred_raw": 290.3580017089844,
+          "vehicle_count_pred": 290.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 155,
+      "clip": "DJI_0030",
+      "window_index_in_clip": 3,
+      "context_end": {
+        "relative_time_s": 420.0,
+        "wall_datetime": "2020-08-08 18:39:03",
+        "sample_grid_s": 420.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 425.0,
+          "wall_datetime": "2020-08-08 18:39:08",
+          "sample_grid_s": 425.0,
+          "vehicle_count_actual": 293.0,
+          "vehicle_count_pred_raw": 290.3604736328125,
+          "vehicle_count_pred": 290.0,
+          "error": -3.0,
+          "abs_error": 3.0
+        }
+      ]
+    },
+    {
+      "sample_index": 156,
+      "clip": "DJI_0030",
+      "window_index_in_clip": 4,
+      "context_end": {
+        "relative_time_s": 425.0,
+        "wall_datetime": "2020-08-08 18:39:08",
+        "sample_grid_s": 425.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 430.0,
+          "wall_datetime": "2020-08-08 18:39:13",
+          "sample_grid_s": 430.0,
+          "vehicle_count_actual": 293.0,
+          "vehicle_count_pred_raw": 290.5528869628906,
+          "vehicle_count_pred": 291.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    },
+    {
+      "sample_index": 157,
+      "clip": "DJI_0030",
+      "window_index_in_clip": 5,
+      "context_end": {
+        "relative_time_s": 430.0,
+        "wall_datetime": "2020-08-08 18:39:13",
+        "sample_grid_s": 430.0
+      },
+      "forecast_horizon": [
+        {
+          "horizon_step": 0,
+          "relative_time_s": 435.0,
+          "wall_datetime": "2020-08-08 18:39:18",
+          "sample_grid_s": 435.0,
+          "vehicle_count_actual": 293.0,
+          "vehicle_count_pred_raw": 290.8472595214844,
+          "vehicle_count_pred": 291.0,
+          "error": -2.0,
+          "abs_error": 2.0
+        }
+      ]
+    }
+  ]
+}

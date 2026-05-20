@@ -1,0 +1,5 @@
+run_dir=result\20260419_195304
+n_train_windows=1414
+n_val_windows=39
+n_features=2
+Note: windows are built inside each DJI clip only; clips are separated by ~10 min in real data.

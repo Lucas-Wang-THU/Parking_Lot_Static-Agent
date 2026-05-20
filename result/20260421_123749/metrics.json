@@ -1,0 +1,5 @@
+{
+  "best_val_loss": 0.9255887541277655,
+  "epochs_ran": 51,
+  "early_stopped": true
+}

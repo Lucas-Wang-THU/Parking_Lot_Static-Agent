@@ -1,0 +1,48 @@
+data:
+  dataset_root: dataset
+  raw_data_root: data
+  target_column: vehicle_count
+  time_column: relative_time_s
+  gap_between_clips_minutes: 10
+features:
+  use_time: true
+  use_count_in_window: true
+window:
+  size: 8
+  horizon: 1
+model:
+  name: transformer
+  lstm:
+    hidden_size: 128
+    num_layers: 2
+    dropout: 0.2
+    bidirectional: false
+  transformer:
+    d_model: 512
+    nhead: 8
+    num_layers: 3
+    dim_feedforward: 256
+    dropout: 0.1
+    pool: mean
+train:
+  batch_size: 64
+  epochs: 100
+  lr: 0.0005
+  weight_decay: 0.0005
+  grad_clip_norm: 1.0
+  early_stopping_patience: 15
+  lr_scheduler: plateau
+  plateau_factor: 0.5
+  plateau_patience: 5
+  cosine_t_max: null
+  seed: 3407
+  num_workers: 0
+  use_amp: true
+result:
+  root: result
+  render_dlp_frames: true
+  render_max_per_clip: null
+  render_stride: 1
+  round_predictions: true
+  round_mode: round
+  clip_min: 0

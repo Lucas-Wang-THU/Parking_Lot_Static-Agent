@@ -1,0 +1,36 @@
+{
+  "seed": {
+    "clip": "DJI_0030",
+    "timeseries_csv": "D:\\Parking_lot_static\\dataset\\DJI_0030\\timeseries_5s.csv",
+    "window": 8,
+    "stride_seconds": 300
+  },
+  "durations": {
+    "1_month": {
+      "seconds": 2592000,
+      "steps": 8640,
+      "mean": 80.72407407407407,
+      "min": 80.0,
+      "max": 289.0
+    },
+    "6_months": {
+      "seconds": 15724800,
+      "steps": 52416,
+      "mean": 80.11935286935287,
+      "min": 80.0,
+      "max": 289.0
+    },
+    "1_year": {
+      "seconds": 31536000,
+      "steps": 105120,
+      "mean": 80.05951293759513,
+      "min": 80.0,
+      "max": 289.0
+    }
+  },
+  "meta": {
+    "note": "Forecast is autoregressive and uses coarse stride_seconds; it is not a calendar-aware model.",
+    "model": "transformer",
+    "target_column": "vehicle_count"
+  }
+}

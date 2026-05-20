@@ -1,0 +1,22 @@
+# Parking_lot_static — 训练 / 预测 / 评估 / 多 clip 工具链
+# Python 3.10+ 推荐。Windows 上安装 PyTorch 若失败，可从 https://pytorch.org 按 CUDA/CPU 选择对应命令。
+
+# 核心数值与配置
+numpy>=1.22.0,<3
+PyYAML>=6.0
+
+# 曲线与静态图（utils/viz.py、预测图、泊位示意等）
+matplotlib>=3.7.0
+
+# 模型与 DataLoader（train.py、predict.py、utils/engine.py 等）
+torch>=2.0.0
+
+# DLP 数据集与帧渲染（dlp/、utils/dlp_render.py；可选功能）
+pandas>=1.5.0
+Pillow>=9.0.0
+
+# raw-data-processing/ 下部分脚本
+tqdm>=4.65.0
+
+# 先安装主项目依赖：pip install -r requirements.txt
+openai>=1.30.0

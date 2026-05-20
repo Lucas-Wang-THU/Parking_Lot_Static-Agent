@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>停车场运营看板 · Agent</title>
+    <link rel="stylesheet" href="/static/styles.css?v=13" />
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked@11.1.1/marked.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.7/dist/purify.min.js" defer></script>
+    <script src="/static/app.js?v=26" defer></script>
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">P</div>
+        <div>
+          <h1>停车场运营看板</h1>
+          <p>手风琴分区 · 预测曲线 · Agent 对话与管理建议时间线</p>
+        </div>
+      </div>
+      <div class="toolbar">
+        <span id="sessionPill" class="session-pill">加载会话…</span>
+        <button type="button" class="btn" id="btnRefresh" title="刷新图表与状态">刷新</button>
+        <button type="button" class="btn btn-shutdown" id="btnShutdownApp" title="结束 Agent 服务并关闭看板">结束</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="charts-panel" aria-label="看板" tabindex="0">
+        <div class="dash-acc-toolbar">
+          <span class="dash-acc-toolbar-label">看板分区</span>
+          <button type="button" class="btn btn-sm" id="btnAccExpandAll">全部展开</button>
+          <button type="button" class="btn btn-sm" id="btnAccCollapseAll">全部收起</button>
+        </div>
+
+        <details class="dash-accordion" data-acc="overview">
+          <summary class="dash-accordion-summary">总览 · 预测 Run 与多场分析</summary>
+          <div class="dash-accordion-body">
+            <div class="card card-pred-model" id="predModelCard">
+              <div class="card-head">
+                <h2>预测模型与 Run</h2>
+                <span class="card-sub">切换权重 · test_predictions</span>
+              </div>
+              <div class="pred-model-body">
+                <p id="predModelStatus" class="pred-model-status" aria-live="polite">加载中…</p>
+                <p id="predModelErr" class="pred-model-err" hidden></p>
+                <div class="pred-model-actions">
+                  <button type="button" class="btn btn-primary" data-pred-attach="default">默认 temp</button>
+                  <button type="button" class="btn" data-pred-attach="auto">新建 run</button>
+                </div>
+                <div class="pred-recent-wrap">
+                  <span class="pred-recent-label">近期 result</span>
+                  <div id="predRecentRuns" class="pred-recent-chips"></div>
+                </div>
+              </div>
+            </div>
+            <div class="card card-analyze" id="analyzeCard">
+              <div class="card-head">
+                <h2>多停车场 CSV 分析</h2>
+                <span class="card-sub">点击选场</span>
+              </div>
+              <div class="analyze-card-body">
+                <p id="analyzeSelectErr" class="analyze-select-err" hidden role="alert"></p>
+                <div id="analyzeVisualRoot" class="analyze-visual-root" aria-live="polite">
+                  <p class="analyze-placeholder">加载中…</p>
+                </div>
+                <div class="analyze-actions">
+                  <button type="button" class="btn btn-primary" id="btnRunAnalyze">运行分析</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="dash-accordion" data-acc="clip" open>
+          <summary class="dash-accordion-summary">当前停车场 · 数据 / 时间线 / 几何 / 收入</summary>
+          <div class="dash-accordion-body">
+            <p id="clipAccPlaceholder" class="dash-acc-placeholder">请先在总览或多场分析中选择停车场。</p>
+            <section id="clipDashboardSection" class="clip-dashboard clip-dashboard-stack" hidden>
+              <div class="card card-clip">
+                <div class="card-head">
+                  <h2 id="clipDashboardTitle">停车场数据</h2>
+                  <span id="clipDashboardSub" class="card-sub"></span>
+                </div>
+                <div id="clipDashboardBody" class="clip-dashboard-body"></div>
+              </div>
+              <div class="card card-clip-chart" id="clipTimelineCard">
+                <div class="card-head">
+                  <h2 id="clipTimelineTitle">车辆数 — 时间</h2>
+                  <span id="clipTimelineMeta" class="card-sub"></span>
+                </div>
+                <div id="chartClipTimeline" class="chart-wrap chart-wrap-timeline" role="img"></div>
+              </div>
+              <div class="card card-geom" id="parkingGeomCard">
+                <div class="card-head">
+                  <h2>泊位与停放几何</h2>
+                  <span class="card-sub">点击平面图全屏</span>
+                </div>
+                <div class="geom-body">
+                  <div class="geom-controls">
+                    <label class="geom-label"
+                      >时刻 <input type="number" id="geomTimeInput" step="5" min="0" />
+                    </label>
+                    <button type="button" class="btn btn-primary" id="btnGeomRender">更新平面图</button>
+                  </div>
+                  <p class="geom-time-max" id="geomTimeMax" hidden></p>
+                  <p class="geom-hint" id="geomHint"></p>
+                  <div id="geomQuickPick" class="geom-chips"></div>
+                  <div id="geomError" class="geom-err" hidden></div>
+                  <div class="geom-img-wrap">
+                    <img id="geomImg" class="geom-img geom-img-zoomable" alt="泊位平面图" hidden />
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="card card-revenue" id="revenueCard">
+              <div class="card-head">
+                <h2>收入估算</h2>
+                <span class="card-sub">路侧占道费</span>
+              </div>
+              <div class="revenue-body">
+                <div class="revenue-controls">
+                  <label class="revenue-label"
+                    >地区
+                    <select id="pricingZoneSelect">
+                      <option value="class_1" selected>一类</option>
+                      <option value="class_2">二类</option>
+                      <option value="class_3">三类</option>
+                    </select>
+                  </label>
+                  <label class="revenue-label"
+                    >车型
+                    <select id="pricingVehicleSelect">
+                      <option value="small" selected>小型</option>
+                      <option value="large">大型</option>
+                    </select>
+                  </label>
+                  <label class="revenue-check">
+                    <input type="checkbox" id="pricingCompareAllZones" />
+                    对比三区
+                  </label>
+                </div>
+                <p id="revenueKpi" class="revenue-kpi">请选择停车场。</p>
+                <p id="revenueErr" class="revenue-err" hidden></p>
+                <div id="chartRevenue" class="chart-wrap chart-wrap-revenue" role="img"></div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="dash-accordion" data-acc="forecast" open>
+          <summary class="dash-accordion-summary">预测 · 7 天 / 3 个月</summary>
+          <div class="dash-accordion-body">
+            <div id="forecastHint" class="hint forecast-hint-in-acc" hidden></div>
+            <div class="forecast-charts-grid">
+              <div class="card card-forecast-7">
+                <div class="card-head">
+                  <h2>近端 · 约 7 天</h2>
+                  <span id="meta7" class="card-sub">—</span>
+                </div>
+                <div id="chart7" class="chart-wrap chart-wrap-forecast" role="img"></div>
+              </div>
+              <div class="card card-forecast-3m">
+                <div class="card-head">
+                  <h2>远端 · 约 3 个月</h2>
+                  <span id="meta3m" class="card-sub">—</span>
+                </div>
+                <div id="chart3m" class="chart-wrap chart-wrap-forecast" role="img"></div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="dash-accordion" data-acc="suggestions" open>
+          <summary class="dash-accordion-summary">建议 · 管理方时间线</summary>
+          <div class="dash-accordion-body">
+            <div class="card card-mgmt" id="managementCard">
+              <div class="card-head">
+                <h2>给管理方的建议</h2>
+                <span class="card-sub">摘录时间线 + 工具参考</span>
+              </div>
+              <div class="mgmt-card-body">
+                <div class="mgmt-block mgmt-block--llm">
+                  <div class="mgmt-block-head">
+                    <span class="mgmt-block-badge">A</span>
+                    <div class="mgmt-block-title">Agent 管理建议历史</div>
+                  </div>
+                  <p class="mgmt-block-hint">每轮相关对话会追加摘录；结束对话时可保留或导出 JSON。</p>
+                  <div id="mgmtTimeline" class="mgmt-timeline" aria-live="polite"></div>
+                </div>
+                <div class="mgmt-block mgmt-block--tool">
+                  <div class="mgmt-block-head">
+                    <span class="mgmt-block-badge mgmt-block-badge--tool">B</span>
+                    <div class="mgmt-block-title">测试集误差（工具）</div>
+                  </div>
+                  <div id="mgmtFromTool" class="mgmt-tool-body"></div>
+                </div>
+              </div>
+            </div>
+            <div class="card card-agent-suggest" id="agentSuggestCard">
+              <div class="card-head">
+                <h2>运营建议汇整</h2>
+              </div>
+              <div id="agentSuggestCardBody" class="agent-suggest-body">
+                <section class="agent-suggest-sec">
+                  <h3 class="agent-suggest-sec-title">工具建议</h3>
+                  <ul id="agentSuggestList" class="agent-suggest-ul"></ul>
+                  <p id="agentSuggestPredNote" class="agent-suggest-note" hidden></p>
+                </section>
+                <section class="agent-suggest-sec">
+                  <h3 class="agent-suggest-sec-title">各场 CSV</h3>
+                  <p id="agentSuggestCsvMeta" class="agent-suggest-meta"></p>
+                  <div id="agentSuggestCsvGrid" class="csv-mini-grid"></div>
+                </section>
+              </div>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <aside class="chat-panel">
+        <div class="chat-head">
+          <span class="chat-head-title">停车场管理者 Agent</span>
+          <button type="button" class="btn btn-chat-end" id="btnEndChat">结束对话</button>
+        </div>
+        <div id="messages" class="messages" role="log"></div>
+        <div id="typing" class="typing"></div>
+        <form class="chat-form" id="chatForm" action="javascript:void(0)" method="post">
+          <textarea
+            id="input"
+            rows="3"
+            placeholder="向 Agent 描述问题；直接回车可换行继续输入"
+            aria-describedby="chatSendHints"
+          ></textarea>
+          <button
+            type="submit"
+            class="btn btn-primary chat-send-btn"
+            id="btnSendChat"
+            title="Ctrl+Enter 发送（Mac：⌘+Enter）"
+          >
+            <span class="chat-send-label">发送</span>
+            <span class="chat-send-kbd" id="chatSendKbd">Ctrl+Enter</span>
+            <span class="chat-send-prompt-hint" id="chatSendPromptHint">回车换行</span>
+            <span class="chat-send-hints" id="chatSendHints" hidden>快捷键与示例提示</span>
+            <span class="chat-send-template" id="chatSendTemplate">例：分析占用率并给出管理建议</span>
+          </button>
+        </form>
+      </aside>
+    </main>
+
+    <dialog id="endChatDialog" class="end-chat-dialog">
+      <form method="dialog" class="end-chat-dialog-form">
+        <h2 class="end-chat-dialog-title">结束对话</h2>
+        <p class="end-chat-dialog-lead">预测目录与已选停车场不会清除。</p>
+        <div class="end-chat-dialog-actions">
+          <button type="submit" class="btn btn-primary" value="chat-only">仅清空对话</button>
+          <button type="submit" class="btn" value="chat-and-mgmt">清空对话与建议历史</button>
+          <button type="submit" class="btn" value="export">导出 JSON 后清空对话</button>
+          <button type="button" class="btn" id="btnEndChatCancel">取消</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="geomLightbox" class="geom-lightbox">
+      <div class="geom-lightbox-inner">
+        <button type="button" class="btn geom-lightbox-close" id="btnGeomLightboxClose">×</button>
+        <img id="geomLightboxImg" class="geom-lightbox-img" alt="全屏平面图" />
+      </div>
+    </dialog>
+  </body>
+</html>

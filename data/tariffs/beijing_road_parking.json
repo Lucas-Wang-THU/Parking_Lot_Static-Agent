@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.1",
+  "jurisdiction": "CN-BJ",
+  "source": {
+    "title": "北京市道路停车占道费收费标准",
+    "url": "https://www.beijing.gov.cn/fwcj/jiage/jtfw1/65c1eb9a11a82834a863963a.html"
+  },
+  "site_assumption": {
+    "label_zh": "海淀南路南侧停车场（项目统一场地描述）",
+    "note_zh": "计费分区由用户选择 class_1|class_2|class_3，不与 GPS 自动判定绑定"
+  },
+  "vehicle_class_default": "small",
+  "billing_mode": "road_occupancy_proxy",
+  "disclaimers": [
+    "Rates are municipal road-side parking fees, not private garage contracts.",
+    "Revenue uses instantaneous vehicle_count as occupied spaces (occupancy-duration proxy), not per-entry session billing."
+  ],
+  "zone_catalog": {
+    "class_1": {
+      "name_zh": "一类地区",
+      "definition_zh": "三环路(含)以内及 CBD、燕莎、中关村西区、翠微商业区等"
+    },
+    "class_2": {
+      "name_zh": "二类地区",
+      "definition_zh": "五环路(含)以内除一类以外的区域"
+    },
+    "class_3": {
+      "name_zh": "三类地区",
+      "definition_zh": "五环路以外区域"
+    }
+  },
+  "rates_cny": {
+    "class_1": {
+      "small": {
+        "day": {
+          "window_local": ["07:00", "19:00"],
+          "unit_minutes": 15,
+          "first_hour_per_unit": 2.5,
+          "after_first_hour_per_unit": 3.75
+        },
+        "night": {
+          "window_local": ["19:00", "07:00"],
+          "unit_hours": 2,
+          "per_unit": 1.0,
+          "start_exclusive": "19:00"
+        }
+      },
+      "large": {
+        "day": { "first_hour_per_unit": 5.0, "after_first_hour_per_unit": 7.5 },
+        "night": { "per_unit": 2.0 }
+      }
+    },
+    "class_2": {
+      "small": {
+        "day": { "first_hour_per_unit": 1.5, "after_first_hour_per_unit": 2.25 },
+        "night": { "per_unit": 1.0 }
+      },
+      "large": {
+        "day": { "first_hour_per_unit": 3.0, "after_first_hour_per_unit": 4.5 },
+        "night": { "per_unit": 2.0 }
+      }
+    },
+    "class_3": {
+      "small": {
+        "day": { "first_hour_per_unit": 0.5, "after_first_hour_per_unit": 0.75 },
+        "night": { "per_unit": 1.0 }
+      },
+      "large": {
+        "day": { "first_hour_per_unit": 1.0, "after_first_hour_per_unit": 1.5 },
+        "night": { "per_unit": 2.0 }
+      }
+    }
+  },
+  "derived_for_algorithm": {
+    "comment": "Small vehicle blended day rate: 50% first-hour tier + 50% after-first-hour tier, converted to CNY per vehicle-hour.",
+    "small_blended_yuan_per_hour_day": {
+      "class_1": 12.5,
+      "class_2": 7.5,
+      "class_3": 2.5
+    },
+    "small_yuan_per_hour_night": {
+      "class_1": 0.5,
+      "class_2": 0.5,
+      "class_3": 0.5
+    },
+    "large_day_multiplier": 2.0,
+    "large_night_yuan_per_hour": 1.0
+  },
+  "policy_hooks_for_ai": {
+    "night_cap_rule": "各区可对特定路段夜间费动态调整，原则上不高于同类地区现行白天收费标准",
+    "residential_parking": "居住认证价不高于现行夜间标准",
+    "cross_midnight": "跨昼夜且不足分界点前一个计时单位，按分界点前标准计收，不得拆分两时段"
+  }
+}

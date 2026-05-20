@@ -1,0 +1,56 @@
+# Vehicle-count forecasting: sliding-window time series
+experiment:
+  seed: 42
+  device: auto   # auto | cuda | cpu
+
+data:
+  dataset_root: dataset
+  # When merging clips by wall-clock time, do not build a window that spans two clips
+  # or spans a gap larger than this (seconds) between consecutive 5 s samples
+  max_intra_window_gap_sec: 30
+  # Reference gap between DJI sessions (for logging / optional feature scale)
+  inter_clip_gap_minutes: 10
+  use_vehicle_lag: true
+  # Wall-clock hour as sin/cos on each timestep (from wall_datetime)
+  use_cyclical_hour: true
+  # Seconds since clip start (sample_grid_s), normalized per clip to [0,1]
+  use_normalized_clip_time: true
+
+model:
+  # lstm | transformer
+  name: lstm
+  window_size: 24
+  horizon: 1          # predict vehicle_count this many steps after the window end
+  dropout: 0.2
+
+  lstm:
+    hidden_size: 128
+    num_layers: 2
+    bidirectional: false
+
+  transformer:
+    d_model: 128
+    nhead: 4
+    num_encoder_layers: 3
+    dim_feedforward: 256
+    dropout: 0.1
+    activation: gelu
+
+train:
+  batch_size: 64
+  epochs: 200
+  lr: 0.001
+  weight_decay: 0.0001
+  grad_clip_norm: 1.0
+  early_stopping_patience: 25
+  # plateau | cosine | none
+  scheduler: plateau
+  scheduler_patience: 8
+  scheduler_factor: 0.5
+  # huber | mse
+  loss: huber
+  huber_delta: 1.0
+  num_workers: 0
+
+result:
+  root: result
